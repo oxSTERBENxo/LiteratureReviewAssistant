@@ -1,5 +1,5 @@
 
-  # Literature Review Assistant Wireframe
+  # Literature Review Assistant 
 
   ## Running the code
 
